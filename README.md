@@ -17,14 +17,13 @@ The Arta node is designed around the following components:
 | Consensus module | Block validation and finality |
 | State database | Account balances, contract state |
 | RPC/API server | JSON-RPC interface for wallets and dApps |
-| Smart contract runtime | Execution environment compatible with [arta-contracts](https://github.com/artablok/arta-contracts) |
+| Smart contract runtime | Planned execution environment; compatibility target under internal review |
 
 See [`docs/architecture.md`](./docs/architecture.md) for details.
 
 ## Related Repositories
 
 - [arta-core](https://github.com/artablok/arta-core) — ecosystem overview and specifications
-- [arta-contracts](https://github.com/artablok/arta-contracts) — smart contracts
 - [arta-sdk](https://github.com/artablok/arta-sdk) — client SDK
 
 ## Contributing
