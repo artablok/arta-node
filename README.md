@@ -1,6 +1,6 @@
 # arta-node
 
-Core node implementation for the Arta Blockchain network.
+Architecture and design specifications for a proposed Arta Blockchain node client.
 
 ## Status
 
