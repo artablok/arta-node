@@ -4,8 +4,7 @@ Core node implementation for the Arta Blockchain network.
 
 ## Status
 
-🚧 **In active development.** This repository currently contains architecture and design documentation.
-Source code for the node client will be published here incrementally as development progresses.
+📐 **Architecture stage (no released code).** This repository contains design documents and specifications only; no node client source is published yet, and no implementation timeline is committed. Contents are subject to change.
 
 ## Planned Architecture
 
